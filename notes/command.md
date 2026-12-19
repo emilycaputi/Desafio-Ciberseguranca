@@ -29,5 +29,3 @@ medusa -h 192.168.56.101 -u msfadmin -p msfadmin -M smbnt -t 1
 medusa -h 192.168.56.101 -U <(printf "admin\nmsfadmin\n") -P <(printf "123456\nmsfadmin\n") -M smbnt -t 2
 FATAL: Failed to create root login thread pool for host: 192.168.56.101
 **Nota: O Medusa não aceitou o descritor temporário gerado pelo shell como arquivo de entrada nesse cenário, encerrando com falha de pool de threads.**
-
-    - Evidência: images/smb-teste.png
